@@ -88,7 +88,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.12; font-weight: 700;
 .lugar { background: var(--tinta); color: var(--cantera); padding: 0; }
 .lugar-rejilla { display: grid; }
 @media (min-width: 900px) { .lugar-rejilla { grid-template-columns: 1.3fr 1fr; } }
-.foto-pendiente { min-height: 20rem; display: grid; place-items: end start; padding: 1.25rem; background: #1d3249; border-right: 1px solid #2b4561; color: var(--ladrillo-claro); font-size: 0.92rem; }
+.mapa { margin: 0; padding: 1.5rem 1.25rem 1.25rem; background: #1d3249; display: grid; justify-items: center; align-content: center; gap: .75rem; }.mapa svg { width: 100%; max-width: 17rem; height: auto; fill: var(--ladrillo-claro); }.mapa text { fill: var(--papel); font-size: 18px; font-weight: 650; }.mapa .escala { font-size: 15px; font-weight: 400; }.mapa path { stroke: #c3ccd7; stroke-width: 2; fill: none; }.mapa figcaption { color: #c3ccd7; font-size: .85rem; }
 .lugar-texto { padding: 2.75rem 1.25rem; }
 @media (min-width: 720px) { .lugar-texto { padding: 3.25rem 2.5rem; } }
 .lugar h2 { color: var(--papel); }
@@ -169,7 +169,7 @@ footer { background: var(--papel); border-top: 1px solid var(--regla); padding: 
 
   <section class="lugar" id="lugar">
     <div class="lugar-rejilla">
-      <div class="foto-pendiente" role="img" aria-label="Espacio para foto pendiente">Aquí va una foto tuya en la zona (pendiente)</div>
+      <figure class="mapa"><svg viewBox="0 0 320 500" role="img" aria-label="Mapa de las zonas que atiendo, de norte a sur: Pachuca, Tizayuca, Tecámac, Ecatepec y Ciudad de México."><circle cx="249" cy="40" r="7"/><text x="249" y="24" text-anchor="middle">Pachuca</text><circle cx="117" cy="195" r="7"/><text x="131" y="201" text-anchor="start">Tizayuca</text><circle cx="128" cy="267" r="7"/><text x="142" y="273" text-anchor="start">Tecámac</text><circle cx="85" cy="330" r="7"/><text x="99" y="336" text-anchor="start">Ecatepec</text><circle cx="40" cy="465" r="7"/><text x="54" y="471" text-anchor="start">Ciudad de México</text><path d="M245 468h50m0-6v12m-50-12v12"/><text class="escala" x="270" y="490" text-anchor="middle">10 km</text></svg><figcaption>Posiciones aproximadas</figcaption></figure>
       <div class="lugar-texto">
         <h2>Atiendo donde está tu inmueble</h2>
         <p>Atiendo con cita previa.</p>
